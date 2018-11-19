@@ -6,7 +6,7 @@ This project is for CS 121 Information Retrieval at UC Irvine. The project is to
 
 ## Progress
 This is a work in progress in the very early stages but we expect to be finished by December. 
-### Milestone 1 (in progress):
+### Milestone 1 (finished):
 Create a basic information retrieval system that stores terms in an inverted index and can retrieve the URL from a given search in a reasonable amount of time.
 ### Milestone 2 (to-do):
 Give the search engine a ranking system that can preset more useful results first. Add more helpful metadata to help make the ranking more effective.
